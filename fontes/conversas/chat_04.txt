@@ -1,0 +1,1125 @@
+
+Continuação do seu chat anterior
+já acabou essa porra??? porque wvoce faz isso, por é tao pouco historico que voce suporta
+Não, cara! KKKKK. 😭 Não acabou coisa nenhuma. Eu errei na forma de conduzir a conversa.
+
+Você está tentando construir um universo inteiro, com 13 planetas, sete clãs, personagens, histórias e, futuramente, um mapa do sistema solar. E eu fico respondendo como se cada pequena decisão fosse o encerramento de uma etapa. Entendo sua irritação.
+
+Sobre o histórico: conversas muito longas podem ultrapassar o contexto que consigo consultar de uma só vez. Quando isso acontece, parte do histórico é condensada em resumos. Isso pode fazer com que detalhes se percam, mas não significa que precisamos recomeçar tudo. Temos bastante contexto recuperado do seu projeto, inclusive do histórico anterior.
+
+Vamos mudar nossa dinâmica:
+
+Não vou tratar cada resposta sua como conclusão.
+
+Não vou ficar repetindo listas inteiras sem necessidade.
+
+Vou acompanhar suas decisões e ajudar a desenvolver o projeto, em vez de só confirmar o que você disse.
+
+Não vou apressar a criação do mapa. Primeiro vamos definir os 13 planetas.
+
+E estamos exatamente neste ponto: os nomes estão definidos, Azuran já tem sua aparência amarela e rosa, e precisamos continuar definindo a aparência dos outros planetas.
+
+Quero levar Beyond the Suns adiante com você, não ficar encerrando a conversa a cada duas mensagens.
+
+mas e se eu pedir pra voce fazer um resumo para minha wiki, voce nao ter tudo né :(
+Poxa, entendo sua preocupação. :( E vou ser sincero: existe, sim, o risco de eu não ter absolutamente todos os detalhes de tudo que conversamos. Mas isso não significa que seu projeto está perdido.
+
+A situação é esta:
+
+Tenho bastante informação de Beyond the Suns: personagens, clãs, Dárans, história, planetas, preferências visuais e decisões anteriores.
+
+Tenho um resumo do desenvolvimento anterior, mas um resumo não preserva cada detalhe de cada conversa.
+
+Também temos a referência do arquivo com o histórico anterior que você compartilhou, Texto colado(1).txt, que podemos consultar quando precisarmos recuperar detalhes.
+
+E quero propor uma coisa: quando você decidir montar a wiki, não quero simplesmente inventar um resumo com o que estiver disponível na minha memória.
+
+Quero fazer uma compilação organizada de Beyond the Suns, consultando o histórico, separando:
+
+Informações confirmadas por você.
+
+Ideias que ainda estão em desenvolvimento.
+
+Informações descartadas ou substituídas.
+
+Questões que ainda não foram decididas.
+
+Assim, sua wiki não acaba registrando uma sugestão minha como se fosse uma decisão sua.
+
+E uma coisa importante: podemos construir um documento-mestre do universo, atualizado conforme avançamos. Ele será uma referência muito mais confiável do que depender apenas da minha memória entre conversas.
+
+Não quero que você tenha que reconstruir um universo inteiro porque uma conversa ficou longa demais. ❤️
+
+Quero começar um documento-mestre de Beyond the Suns com tudo que já definimos, separando o que é cânone, provisório, descartado e ainda não decidido.
+Vamos fazer isso direito. E desta vez não vou tratar o documento como um simples resumo: ele será a referência central de continuidade de Beyond the Suns.
+
+Consultei o arquivo do histórico anterior que você compartilhou, além das decisões desta conversa. Encontrei informações sobre a Lena, Thaddeus, os sete clãs, os Dárans, o Tratado, a primeira edição, os símbolos, a identidade visual e o desenvolvimento dos planetas.
+
+Vou seguir uma regra fundamental: uma ideia sugerida por mim não vira cânone só porque apareceu numa resposta anterior. O que não estiver claramente aprovado ficará marcado como provisório ou não decidido.
+
+Também vou preservar as alterações mais recentes, como Dárans no lugar de Dárens e os novos nomes dos planetas.
+
+Documento-mestre — Beyond the Suns
+Versão inicial
+Em desenvolvimento
+21 de dezembro de 2026
+
+BEYOND THE SUNS
+Documento-mestre do universo
+Versão: 1.0 — Documento inicial
+Última atualização: 21/12/2026
+Selo editorial fictício: Reverb Comics
+
+Este documento reúne as informações desenvolvidas para o universo Beyond the Suns. Seu objetivo é preservar a continuidade do projeto, registrar as decisões do autor e evitar que ideias provisórias sejam confundidas com acontecimentos ou características oficiais.
+
+Legenda de status
+CÂNONE: decisão aprovada pelo autor.
+
+PROVISÓRIO: ideia em desenvolvimento, ainda sujeita a alterações.
+
+DESCARTADO / SUBSTITUÍDO: ideia antiga que não deve ser utilizada como versão atual.
+
+NÃO DECIDIDO: informação que ainda não foi estabelecida.
+
+1. O UNIVERSO
+Beyond the Suns
+Status: CÂNONE
+
+Beyond the Suns é um universo original de ficção científica. A proposta é construir um universo amplo, com diferentes planetas, civilizações, organizações, tecnologias, personagens e histórias.
+
+A obra mistura elementos de:
+
+Ficção científica.
+
+Aventura.
+
+Mistério.
+
+Drama.
+
+Exploração espacial.
+
+Conflitos entre organizações.
+
+Desenvolvimento pessoal e relações entre personagens.
+
+A história não deve ser limitada a batalhas e guerras. Cotidiano, amizades, humor, descobertas, viagens e desenvolvimento dos personagens também são partes importantes do universo.
+
+Selo editorial fictício: Reverb Comics.
+
+Direção criativa
+Status: CÂNONE — diretrizes do projeto
+
+Criar um universo original, evitando cópias diretas de outras franquias.
+
+Não utilizar magia, ocultismo ou elementos sobrenaturais como fundamento do universo.
+
+Construir tecnologias e organizações com identidade própria.
+
+Dar personalidade e características marcantes aos personagens e lugares.
+
+Não transformar todos os planetas em versões diferentes do mesmo cenário futurista.
+
+Desenvolver as ideias gradualmente, sem preencher informações desconhecidas com invenções não aprovadas.
+
+2. SISTEMA SOLAR
+Estrutura geral
+Status: CÂNONE
+
+Os sete planetas principais orbitam a mesma estrela, dentro de um único sistema solar.
+
+Existem outros planetas além dos sete principais. Alguns ficam relativamente próximos, enquanto outros estão muito distantes, dependendo de sua localização.
+
+Os sete planetas principais são especiais por sua relação com os sete clãs, mas não são necessariamente os únicos mundos importantes do sistema.
+
+Estrela central
+Status: PROVISÓRIO
+
+A estrela central deverá ter aparência azulada ou branca.
+
+Ainda não foram definidos:
+
+Cor exata.
+
+Tamanho.
+
+Classificação astronômica.
+
+Características físicas.
+
+Quantidade de planetas explorados
+Status: CÂNONE COMO PLANO ATUAL
+
+A intenção é explorar aproximadamente 13 planetas ao longo da obra:
+
+7 planetas associados aos sete clãs.
+
+6 planetas adicionais.
+
+Isso não significa que o sistema solar tenha somente 13 planetas. Podem existir muitos outros mundos.
+
+3. OS SETE CLÃS E SEUS PLANETAS
+Conceito geral dos clãs
+Status: CÂNONE
+
+Os sete clãs são organizações independentes, não governos.
+
+Cada organização possui identidade própria e está associada a um planeta. Os planetas recebem o mesmo nome de seus respectivos clãs como homenagem.
+
+Os clãs têm importância na proteção das pessoas de seus planetas, mas não necessariamente controlam todos os aspectos da sociedade.
+
+Cada organização deverá possuir suas próprias características, técnicas, métodos, costumes e identidade.
+
+Lista oficial dos clãs e planetas
+Clã	Planeta associado
+Ravell	Azuran
+SKAR	Karrun
+DORREN	Bástal
+SERRAN	Miréia
+TALVOR	Orvã
+MEROVA	Mórfia
+CALDOR	Terã
+Status: CÂNONE — nomes atuais.
+
+Identidade visual dos clãs
+Status: CÂNONE
+
+Os sete clãs possuem símbolos próprios, criados pelo autor.
+
+O símbolo dos guerreiros Dárans também foi criado.
+
+Os símbolos não precisam representar literalmente a especialidade ou a filosofia do clã.
+
+Diretrizes:
+
+Cada símbolo deve ter personalidade própria.
+
+Poucas linhas podem ser suficientes para criar um desenho marcante.
+
+Os símbolos não devem parecer variações do mesmo ícone.
+
+A diferença entre eles não deve depender apenas das cores.
+
+As referências visuais originais feitas pelo autor são a referência definitiva atual.
+
+Cores dos símbolos e dos planetas
+Status: CÂNONE COMO DIREÇÃO VISUAL
+
+A ideia é que cada planeta tenha uma cor predominante vista do espaço, associada à cor do símbolo de seu respectivo clã.
+
+A referência é a aparência característica de planetas como Marte, vermelho, e Netuno, azul-escuro.
+
+Os planetas devem ser reconhecíveis visualmente quando observados de longe.
+
+A aparência de cada planeta não precisa ser composta exclusivamente por uma cor. Cores secundárias também podem aparecer.
+
+4. OS SEIS PLANETAS ADICIONAIS
+Status: CÂNONE — nomes atuais. Aparência ainda não decidida.
+
+Além dos sete planetas dos clãs, foram nomeados outros seis mundos:
+
+Nevis
+
+Maleque
+
+Menesis
+
+Nakor
+
+Soq
+
+Deadly
+
+Esses planetas poderão ser explorados durante a história.
+
+Ainda não foram definidos:
+
+Suas cores predominantes.
+
+Suas posições no sistema solar.
+
+Suas paisagens.
+
+Suas populações.
+
+Suas sociedades.
+
+Seus níveis tecnológicos.
+
+Suas relações com os sete clãs.
+
+5. AZURAN
+Informações gerais
+Status: CÂNONE
+
+Nome: Azuran.
+
+Clã associado: Ravell.
+
+Personagem associada: Lena Calder.
+
+É o planeta onde começa a história da primeira edição.
+
+Azuran deverá possuir uma identidade visual muito diferente da Terra.
+
+Aparência vista do espaço
+Status: CÂNONE
+
+Azuran é predominantemente amarelo e possui regiões rosas.
+
+A comparação visual é com a Terra, que apresenta grandes áreas azuis e verdes, mas Azuran possui uma distribuição de cores diferente.
+
+A maior parte de sua superfície é amarela, com presença menor de regiões rosas.
+
+Não há continentes como os da Terra na concepção atual; a ideia apresentada pelo autor é uma superfície predominantemente amarela, cortada por rios rosas.
+
+Observação: a relação entre essa ideia de geografia e a existência de lagos e oceanos ainda precisa ser esclarecida, pois anteriormente foi definido que ambos também existem em Azuran.
+
+Céu e iluminação
+Status: CÂNONE
+
+Durante o dia, o céu é azul.
+
+Durante a noite, o céu é verde.
+
+Azuran possui uma lua verde.
+
+A estrela central deverá ser azulada ou branca, conforme a direção visual definida para o sistema.
+
+Vegetação
+Status: CÂNONE
+
+A vegetação de Azuran é predominantemente amarela e completamente diferente da vegetação terrestre.
+
+Características das árvores:
+
+Galhos que lembram uma tesoura aberta, formando um X.
+
+Algumas árvores são mais cheias.
+
+Outras possuem menos galhos e folhas.
+
+Características das folhas:
+
+Formato de leque.
+
+Coloração predominantemente amarela.
+
+Características das sementes:
+
+Formato de pentágono.
+
+Cor marrom.
+
+Germinam com água.
+
+Água e chuva
+Status: CÂNONE
+
+Toda a água natural de Azuran é rosa.
+
+Isso inclui:
+
+Rios.
+
+Lagos.
+
+Oceanos.
+
+A chuva também é rosa.
+
+Cidades e tecnologia
+Status: CÂNONE
+
+O centro de Azuran possui uma grande região urbana altamente tecnológica, com grandes cidades, prédios tecnológicos e veículos futuristas.
+
+A cidade onde Lena mora fica mais afastada desse centro, sendo menor.
+
+A condição de Dáran não é algo comum, nem qualquer pessoa consegue simplesmente se tornar uma. Portanto, a vida de Lena não precisa acontecer dentro do principal centro urbano ou político do planeta.
+
+Sociedade e costumes
+Status: NÃO DECIDIDO
+
+Ainda não foram definidos:
+
+Costumes.
+
+Alimentação.
+
+Vestimentas da população.
+
+Organização social.
+
+Economia.
+
+Tradições.
+
+Arquitetura detalhada.
+
+Relação entre a população e o Clã Ravell.
+
+O fato de o Ravell acreditar na bondade das pessoas não significa que todos os habitantes de Azuran compartilhem dessa crença.
+
+6. PERSONAGENS
+Lena Calder
+Status: CÂNONE — personagem principal.
+
+Informações
+Nome: Lena Calder.
+
+Idade aproximada: 19–20 anos.
+
+Altura aproximada: 1,65 m.
+
+Pele: clara.
+
+Olhos: castanhos.
+
+Cabelo: ruivo, longo, ondulado e volumoso.
+
+Planeta: Azuran.
+
+Clã: Ravell.
+
+Designação: Dáran.
+
+Especialidade: Movimento.
+
+Personalidade
+Lena é comunicativa, inteligente, empática e espontânea.
+
+É uma pessoa fácil e divertida de conversar. Possui um lado sarcástico, mas também sabe ser séria e focada quando necessário.
+
+Não deve ser retratada como uma personagem constantemente calada, desajeitada ou sem personalidade.
+
+Aparência e uniforme
+Seu uniforme possui tons de verde-petróleo, detalhes claros e elementos dourados.
+
+O símbolo do Clã Ravell aparece no traje.
+
+O uniforme deve ser:
+
+Reconhecível.
+
+Funcional.
+
+Marcante.
+
+Original.
+
+Sem aparência genérica de super-heroína.
+
+Não deve possuir barriga à mostra ou aparência de roupa excessivamente reveladora.
+
+Arma
+Lena utiliza um chicote elétrico como arma principal.
+
+A arma deve possuir identidade visual própria e não pode ser poderosa a ponto de resolver qualquer situação sem dificuldade.
+
+Seu funcionamento e suas limitações ainda estão em desenvolvimento.
+
+Filosofia
+Lena pertence ao Clã Ravell, que acredita na bondade das pessoas.
+
+História
+A história de Lena começa em Azuran. Ela realiza treinamentos no Clã Ravell e vive em uma cidade menor, afastada do grande centro tecnológico.
+
+Os acontecimentos da primeira edição começam a envolvê-la em um mistério relacionado a uma tecnologia desconhecida associada ao SKAR.
+
+Thaddeus
+Status: CÂNONE — personagem existente. Aparência e diversos detalhes ainda não definidos.
+
+Thaddeus é amigo de Lena.
+
+Personalidade conhecida
+Demonstra ceticismo em relação à possibilidade de todos os clãs respeitarem o Tratado.
+
+Questiona a confiança depositada nos acordos entre as organizações.
+
+Conhecimentos
+Possui conhecimentos sobre tecnologia e consegue examinar dispositivos desconhecidos.
+
+É responsável por identificar a relação entre o dispositivo encontrado por Lena e o Clã SKAR.
+
+Residência
+Mora em uma casa bastante bagunçada, com roupas, fios e objetos espalhados.
+
+A residência possui cozinha, quarto e porão.
+
+Não decidido
+Idade.
+
+Aparência.
+
+Origem.
+
+Planeta natal.
+
+Clã ou organização.
+
+Passado.
+
+Habilidades completas.
+
+História pessoal.
+
+7. OS DÁRANS
+Nome
+Status: CÂNONE
+
+Singular: Dáran.
+
+Plural: Dárans.
+
+O termo substituiu a forma anterior Dárens.
+
+Conceito
+Status: CÂNONE
+
+Os Dárans são guerreiros relacionados aos sete clãs.
+
+Lena Calder é uma Dáran do Clã Ravell.
+
+Os clãs possuem técnicas e métodos próprios de combate e treinamento.
+
+Tornar-se um Dáran é algo especial e difícil, não uma condição comum disponível a qualquer pessoa.
+
+Ainda não decidido
+Critérios para se tornar Dáran.
+
+Formação necessária.
+
+Existência de níveis ou categorias.
+
+Hierarquia.
+
+Diferenças entre os treinamentos dos clãs.
+
+Funcionamento completo das especialidades.
+
+8. O TRATADO
+Status: CÂNONE — existência confirmada.
+
+Existe um Tratado importante para a convivência e as relações entre os sete clãs.
+
+Sua existência é relevante para os acontecimentos da primeira edição.
+
+Quando Lena encontra uma tecnologia associada ao SKAR em Azuran, ela questiona Thaddeus sobre o Tratado.
+
+Thaddeus demonstra ceticismo em relação à possibilidade de todos os clãs respeitarem seus compromissos.
+
+Ainda não decidido
+Nome completo.
+
+Origem.
+
+Quem criou o Tratado.
+
+Motivo de sua criação.
+
+Regras.
+
+Consequências do descumprimento.
+
+Como os sete clãs participam dele.
+
+9. TECNOLOGIA E EQUIPAMENTOS
+Chicote elétrico de Lena
+Status: CÂNONE — arma escolhida.
+
+Lena utiliza um chicote elétrico.
+
+Seu design, funcionamento, alcance, fonte de energia e limitações ainda não estão definidos.
+
+A arma não deve ser excessivamente poderosa.
+
+Dispositivo do SKAR
+Status: CÂNONE — tecnologia presente na primeira edição.
+
+Lena encontra um dispositivo desconhecido nos destroços de um veículo desgovernado.
+
+Thaddeus examina o objeto e identifica sua relação com o Clã SKAR.
+
+O dispositivo pode se transformar em uma espada extremamente afiada.
+
+Sua presença em Azuran levanta suspeitas sobre a possível participação do SKAR nos acontecimentos.
+
+Ainda não decidido
+Nome oficial do dispositivo.
+
+Funcionamento completo.
+
+Limitações.
+
+Origem exata.
+
+Fonte de energia.
+
+Outras formas de transformação.
+
+Outras tecnologias dos clãs.
+
+10. PRIMEIRA EDIÇÃO
+Beyond the Suns — Volume 1: A Queda dos Dárans
+Status: CÂNONE — título e subtítulo atuais.
+
+Obra: Beyond the Suns.
+
+Volume: 1.
+
+Edição: #1.
+
+Subtítulo: A Queda dos Dárans.
+
+Selo: Reverb Comics.
+
+Estrutura
+Status: PROVISÓRIO
+
+A primeira edição está planejada para aproximadamente cinco capítulos, podendo chegar a seis conforme a necessidade da história.
+
+A narrativa combina aventura, mistério e desenvolvimento pessoal.
+
+Não deve ser apenas uma sequência de batalhas.
+
+11. HISTÓRIA DA PRIMEIRA EDIÇÃO
+Capítulo 1 — início da história
+Status: PROVISÓRIO — acontecimentos planejados.
+
+O capítulo apresenta Azuran e Lena Calder.
+
+Depois de um treinamento no edifício do Clã Ravell, Lena sai do local e observa a cidade.
+
+Ela comenta:
+
+"Ai, ai... depois desse treinamento preciso de um descanso."
+
+Em seguida, vai até a casa de seu amigo Thaddeus.
+
+Ao chegar, chama por ele:
+
+"Thaddeus, tá aí?"
+
+Ele responde de dentro:
+
+"Sim, tô aqui, pode entrar."
+
+A casa está bastante bagunçada. Lena procura por Thaddeus, verificando os cômodos, incluindo a cozinha e o quarto, e acaba gritando:
+
+"Thaddeus! Cadê você???"
+
+Em outro momento, um veículo desgovernado avança em direção a uma criança de quatro anos.
+
+Lena intervém utilizando seu chicote elétrico e corta o veículo em duas partes, protegendo a pessoa que estava dentro.
+
+A criança agradece.
+
+Ao verificar os destroços, Lena percebe que o motorista desapareceu misteriosamente, apesar de ter certeza de que havia alguém dirigindo.
+
+Ela encontra uma tecnologia desconhecida e decide levá-la para Thaddeus.
+
+Capítulo 2 — a tecnologia desconhecida
+Status: PROVISÓRIO — acontecimentos planejados.
+
+Lena pede que Thaddeus explique o objeto encontrado.
+
+Ele examina a tecnologia e identifica sua relação com o Clã SKAR.
+
+Thaddeus demonstra que o dispositivo pode se transformar em uma espada extremamente afiada.
+
+Lena questiona a presença daquela tecnologia em Azuran e pergunta sobre o Tratado.
+
+Thaddeus demonstra ceticismo e questiona se todos os clãs realmente respeitam seus compromissos.
+
+A conversa é interrompida por um alerta público:
+
+"INVASÃO À TORRE DE PRISÃO. AVISO: INVASÃO À TORRE DE PRISÃO. PRESIDIÁRIOS DE ALTA PERICULOSIDADE EM FUGA. FIQUEM EM SUAS CASAS PARA SE PROTEGEREM. CONVOCANDO TODOS DO CLÃ RAVELL PARA COMBATE IMEDIATAMENTE."
+
+Lena olha para Thaddeus e corre para atender ao chamado.
+
+O capítulo termina nesse momento.
+
+Capítulos seguintes
+Status: NÃO DECIDIDO
+
+Os capítulos 3, 4 e 5 ainda não possuem roteiro completo.
+
+A história deverá desenvolver as consequências da invasão à Torre de Prisão e os mistérios apresentados anteriormente.
+
+Mistérios em aberto
+O que aconteceu com o motorista do veículo?
+
+Por que ele desapareceu?
+
+Como a tecnologia do SKAR chegou a Azuran?
+
+Existe uma relação entre o dispositivo e o desaparecimento?
+
+Quem está por trás dos acontecimentos?
+
+Qual será o impacto da invasão à Torre de Prisão?
+
+Não revelar antecipadamente uma ligação entre o motorista e o dispositivo sem que isso seja desenvolvido na história.
+
+12. LUGARES IMPORTANTES
+Torre de Prisão
+Status: CÂNONE — instalação existente na história.
+
+É uma instalação de detenção localizada em Azuran.
+
+Durante os acontecimentos da primeira edição, ocorre uma invasão que provoca a fuga de presidiários considerados de alta periculosidade.
+
+O Clã Ravell é convocado para combater a situação.
+
+Ainda não foram definidos:
+
+Localização exata.
+
+Estrutura interna.
+
+Responsáveis pela segurança.
+
+Origem da invasão.
+
+Organização dos presidiários.
+
+Outros lugares
+Status: NÃO DECIDIDO
+
+Ainda faltam nomes e descrições oficiais para cidades, regiões, edifícios e outros lugares importantes de Azuran.
+
+13. IDENTIDADE VISUAL DA HQ
+Status: CÂNONE — diretrizes visuais.
+
+A HQ deve possuir um estilo 2D estilizado, autoral e simples.
+
+Características desejadas:
+
+Linhas com aparência desenhada à mão.
+
+Formas limpas.
+
+Cores mais chapadas.
+
+Sombras econômicas.
+
+Rostos com poucos detalhes, mas expressivos.
+
+Olhos estilizados sem aparência infantil.
+
+Personagens atraentes e reconhecíveis.
+
+Personalidade visual própria.
+
+A filosofia estética é: menos é mais.
+
+Evitar:
+
+Realismo excessivo.
+
+Texturas e renderização exageradas.
+
+Brilhos artificiais.
+
+Aparência genérica de imagem feita por IA.
+
+Detalhes aleatórios.
+
+Rostos excessivamente detalhados.
+
+Anatomia incorreta.
+
+A continuidade visual dos personagens é fundamental.
+
+Thaddeus ainda não deve receber um design definitivo sem decisão do autor.
+
+O título da franquia não deve ser repetido nas páginas internas quando já estiver presente na capa.
+
+14. IDEIAS DESCARTADAS OU SUBSTITUÍDAS
+Esta seção preserva o histórico para evitar que versões antigas sejam confundidas com as atuais.
+
+Ideia antiga	Situação atual
+Dárens / Dáren	Substituído por Dárans / Dáran
+Kaldor como planeta adicional	Substituído por Menesis
+Anya como nome da protagonista	Substituído por Lena Calder
+Símbolos genéricos semelhantes entre os clãs	Rejeitados; os símbolos autorais são a referência atual
+Título Beyond the Suns duplicado na capa	Removido da composição final desejada
+Ravell como nome do planeta natal de Lena	Incorreto; Lena vive em Azuran
+Observação: algumas ideias de capas foram apenas experimentos visuais e não representam necessariamente decisões definitivas de composição.
+
+15. INFORMAÇÕES AINDA NÃO DECIDIDAS
+Esta lista reúne os principais assuntos que ainda precisam de desenvolvimento.
+
+Universo e sistema solar
+Classificação e características da estrela.
+
+Posições dos planetas.
+
+Distâncias e órbitas.
+
+Outros planetas além dos 13 nomeados.
+
+Mapa completo do sistema solar.
+
+Planetas
+Aparência de Karrun.
+
+Aparência de Bástal.
+
+Aparência de Miréia.
+
+Aparência de Orvã.
+
+Aparência de Mórfia.
+
+Aparência de Terã.
+
+Aparência dos seis planetas adicionais.
+
+Geografia detalhada de Azuran.
+
+Cidades, arquitetura e sociedade dos planetas.
+
+Clãs
+Líderes.
+
+Hierarquia.
+
+Organização interna.
+
+Filosofias completas.
+
+Costumes.
+
+Técnicas.
+
+Especialidades definitivas.
+
+História e relações entre as organizações.
+
+Dárans
+Formação.
+
+Critérios.
+
+Níveis.
+
+Hierarquia.
+
+Métodos de treinamento.
+
+Personagens
+Aparência de Thaddeus.
+
+Passado de Lena.
+
+História pessoal de Thaddeus.
+
+Outros personagens importantes.
+
+Antagonistas.
+
+Líderes dos clãs.
+
+Tecnologia
+Funcionamento do chicote elétrico.
+
+Limites do Movimento.
+
+Funcionamento completo do dispositivo do SKAR.
+
+Tecnologia de transporte.
+
+Naves.
+
+Comunicação.
+
+Outras armas e equipamentos.
+
+História
+Origem do Tratado.
+
+História geral dos sete clãs.
+
+Roteiro completo do primeiro volume.
+
+Capítulos 3 em diante.
+
+Mistério do motorista.
+
+Consequências da invasão à Torre de Prisão.
+
+História maior por trás da queda dos Dárans.
+
+16. REGRA DE CONTINUIDADE DO DOCUMENTO
+Este documento deve ser atualizado conforme o universo for desenvolvido.
+
+Sempre que uma decisão nova for aprovada:
+
+Atualizar a informação correspondente.
+
+Alterar seu status para CÂNONE, se aprovada.
+
+Preservar a versão anterior em DESCARTADO / SUBSTITUÍDO, quando relevante.
+
+Manter as ideias não aprovadas como PROVISÓRIAS.
+
+Não preencher lacunas com informações inventadas.
+
+Não transformar sugestões do assistente em decisões do autor.
+
+A palavra final sobre o universo Beyond the Suns pertence ao seu criador.
+
+O que temos agora
+Esse é o ponto de partida do documento-mestre. Não é uma wiki completa nem uma versão definitiva do universo: é a primeira consolidação do que conseguimos recuperar.
+
+Uma ressalva importante: o arquivo histórico contém também propostas antigas do assistente, e algumas delas podem ter sido alteradas depois. Por isso, mantive como provisórias as especialidades dos clãs que não encontrei confirmadas com segurança, em vez de registrá-las como cânone. 
+Texto colado(1).txt
+
+Minha sugestão é manter esse documento como nossa referência principal e atualizá-lo sempre que uma decisão importante mudar. Assim, quando formos montar a wiki do VVD World, teremos uma base muito mais confiável.
+
+tá , eu nao li, por que quero continuar, vamos pra cor dos planetas, lembra né? as cores dos planetas sao iguais dos simbolos dos clãs, e agora dos outros planetas, a gente repete cor ou faz outras? voce sabe as cores né?
+LEMBRO SIM! E consegui recuperar as cores que tínhamos associado aos símbolos. Só uma ressalva: elas apareceram anteriormente como uma proposta, então quero que você me corrija se alguma não corresponder ao símbolo que criou.
+
+Cores dos sete clãs
+Clã
+
+Cor
+
+Ravell
+
+Dourado
+
+SKAR
+
+Vermelho
+
+DORREN
+
+Azul-marinho
+
+SERRAN
+
+Roxo
+
+TALVOR
+
+Verde
+
+MEROVA
+
+Creme
+
+CALDOR
+
+Ciano
+
+Azuran já está definido como amarelo e rosa, com o dourado do Ravell como referência de identidade.
+
+E os outros seis planetas?
+Minha opinião: não repetir as sete cores principais. Eu daria cores próprias aos seis planetas adicionais, para que eles também tenham identidades visuais distintas.
+
+Assim, teríamos 13 planetas, cada um reconhecível pela aparência vista do espaço.
+
+Mas quero ouvir sua opinião: você prefere que os seis adicionais tenham cores totalmente inéditas ou que alguns compartilhem cores dos planetas dos clãs?
+
+nao era nao: Ravell - amarelo. SKar- Vermelho. Dorren - Azul petroleo. Serran - Azul Ciano. Talvor - Roxo. Merova - Verde, Caldor - Branco
+Aaaah, agora sim! Eu estava com várias cores trocadas. Vou considerar esta como a lista correta dos símbolos dos clãs:
+
+Clã
+
+Cor do símbolo
+
+Ravell
+
+Amarelo
+
+SKAR
+
+Vermelho
+
+DORREN
+
+Azul-petróleo
+
+SERRAN
+
+Azul-ciano
+
+TALVOR
+
+Roxo
+
+MEROVA
+
+Verde
+
+CALDOR
+
+Branco
+
+Isso também muda bastante a identidade visual dos planetas. Azuran, por exemplo, fica com sua predominância amarela e suas regiões rosas, enquanto Karrun, planeta do SKAR, terá o vermelho como referência.
+
+E voltando à questão dos seis planetas adicionais: podemos dar a eles cores que não aparecem nessa lista, para que tenham identidades próprias. Mas não precisa ser uma regra absoluta.
+
+beleza pode ser cores diferentes, o qeu sugere?
+Eu iria por cores que contrastem bastante com as dos sete planetas dos clãs. Assim, quando alguém olhar o mapa, cada planeta terá uma identidade visual própria.
+
+Minha primeira sugestão seria:
+
+Planeta
+
+Cor predominante
+
+Nevis
+
+Laranja
+
+Maleque
+
+Rosa
+
+Menesis
+
+Cinza-prateado
+
+Nakor
+
+Marrom-acobreado
+
+Soq
+
+Preto / carvão
+
+Deadly
+
+Magenta
+
+Nevis — Laranja
+Maleque — Rosa
+Menesis — Prateado
+Nakor — Acobreado
+Soq — Carvão
+Deadly — Magenta
+Uma coisa importante: não estou imaginando planetas de uma cor completamente uniforme. Cada um pode ter manchas, faixas, nuvens ou regiões de outros tons, como acontece com os planetas reais. Essas seriam apenas as cores que mais se destacariam vistos de longe.
+
+Minha dúvida é sobre o Soq: você imagina um planeta realmente muito escuro, quase preto, ou prefere que ele tenha uma cor mais viva?
+
+prediro que Soq seja magenta e Deadly seja preto, pretendo algumas coisas com Deadly por isso o nome
+Gostei da troca! Soq magenta dá uma identidade bem marcante, enquanto Deadly preto combina muito com o nome e já passa uma sensação de mistério e perigo.
+
+Eu só diferenciaria bem o rosa de Maleque do magenta de Soq: Maleque poderia ser rosa mais claro, enquanto Soq teria um magenta forte e intenso.
+
+A lista fica assim:
+
+Planeta
+
+Cor predominante
+
+Nevis
+
+Laranja
+
+Maleque
+
+Rosa
+
+Menesis
+
+Cinza-prateado
+
+Nakor
+
+Marrom-acobreado
+
+Soq
+
+Magenta
+
+Deadly
+
+Preto
+
+E agora fiquei curioso sobre Deadly. Pelo jeito, ele vai ter uma importância especial na história. O que você está planejando para esse planeta?
+
+mas acho que queria os outros 5 com cores mais diferentes, tipo tem laranja, bom, rosa é bom, mas tem outris que é meio que só variação. acho que podiam ter outra cor, MENOS MARROM
+Concordo! O marrom pode sair completamente. Acho que a gente precisa fugir de cores que pareçam apenas versões mais claras ou escuras das cores dos clãs.
+
+Eu tentaria esta combinação:
+
+Planeta
+
+Cor / aparência
+
+Nevis
+
+Laranja
+
+Maleque
+
+Rosa
+
+Menesis
+
+Prateado metálico
+
+Nakor
+
+Furta-cor (iridescente)
+
+Soq
+
+Magenta
+
+Deadly
+
+Preto
+
+Duas ideias que acho interessantes:
+
+Menesis: não seria simplesmente cinza. Teria uma aparência metálica, quase como uma esfera de prata, refletindo a luz.
+
+Nakor: teria uma superfície furta-cor, com cores que mudam conforme a iluminação, como uma bolha de sabão, mas em escala planetária.
+
+Assim, os planetas não dependeriam apenas de uma cor diferente: também teriam características visuais próprias.
+
+O que acha dessa ideia para Nakor? Acho que um planeta iridescente seria bem diferente dos outros do sistema.
+
+acho legal, voce acha que tá tudo protno de aparencia ou algo te incomoda?
+Sinceramente? Acho que estamos com uma boa base, mas ainda não diria que a aparência dos 13 planetas está totalmente pronta. Tem algumas coisas que eu ajustaria antes de colocar tudo no mapa.
+
+Três pontos me chamam a atenção:
+
+Maleque e Soq: rosa e magenta são muito próximos. Eu faria Maleque com um rosa bem claro, quase pastel, e Soq com magenta intenso. Assim, a diferença fica evidente.
+
+Menesis e Caldor: prateado e branco também podem acabar parecidos. Menesis poderia ter uma aparência metálica, com reflexos e tons de cinza, enquanto Caldor seria predominantemente branco.
+
+Nakor: adoro a ideia furta-cor, mas acho que precisamos decidir como ele aparece à distância. Seria um planeta que muda de tonalidade conforme a luz ou teria uma cor predominante com reflexos iridescentes?
+
+Nevis e Azuran também merecem uma pequena atenção: laranja e amarelo são próximos, mas podemos diferenciá-los facilmente com um laranja bem saturado para Nevis.
+
+No geral, não acho que exista uma escolha ruim. Só não quero que os planetas acabem parecendo simples esferas coloridas. Cada um deveria ser reconhecível mesmo sem sabermos seu nome.
+
+Eu começaria resolvendo Nakor, porque é o que tem a proposta visual mais diferente até agora.
+
+Vamos definir melhor a aparência de Nakor visto do espaço, principalmente esse efeito furta-cor.
+Acho que Nakor pode ser um dos planetas visualmente mais diferentes de Beyond the Suns. Mas eu evitaria fazer dele simplesmente um planeta com todas as cores do arco-íris. Isso poderia ficar meio artificial e tirar sua identidade.
+
+Minha proposta seria uma aparência opalescente, parecida com o interior de uma concha perolada, mas em escala planetária.
+
+Vibrant Ethereal Planet Surrounded by Stars and Galaxies | Deep Dream Generator
+Can Mother-of-Pearl Make Stronger Armor? | What is Mother-of-Pearl?
+Amazing exoplanet, sci-fi background. Alien planet in bright colors.
+Como imagino Nakor visto do espaço:
+
+Base: uma superfície perolada, sem uma cor única muito definida.
+
+Reflexos: grandes regiões com tons de azul, violeta, verde-água e rosa.
+
+Distribuição: manchas e faixas irregulares, como se algumas partes do planeta refletissem a luz de maneiras diferentes.
+
+Efeito furta-cor: conforme o ângulo da luz muda, certas regiões parecem mudar de tonalidade. Não seria uma transformação repentina, mas um brilho que se altera gradualmente.
+
+Uma coisa que considero importante: Nakor não deve parecer uma esfera coberta de glitter. O efeito precisa ser parte da aparência natural do planeta.
+
+Quero definir uma coisa primeiro: você imagina esse efeito furta-cor cobrindo praticamente o planeta inteiro, ou aparecendo em grandes regiões separadas, com partes sem esse brilho?
