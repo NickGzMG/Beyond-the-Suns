@@ -1,0 +1,6 @@
+.x .xg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.xc{border:2px solid currentColor;border-radius:6px;padding:14px;margin:10px 0}.xc img{max-width:100%}.card{max-width:340px}
+.x textarea{width:100%;font:inherit}.x button,.x label{margin:4px;padding:6px 10px;cursor:pointer}
+.x svg{width:100%;fill:none;stroke:currentColor;stroke-width:5}.whip{transition:d .5s}.xc:hover .whip,.xc:focus .whip{d:path("M20 60 Q120 0 210 60")}
+.brace{stroke-width:10;transition:.4s}.xc:hover .brace,.xc:focus .brace{stroke:#f2a900;filter:drop-shadow(0 0 8px #ffd34d)}
+.xh{display:flex;align-items:flex-end;gap:18px;overflow-x:auto}.xh figure{margin:0;text-align:center;flex:0 0 120px}.fig{display:flex;justify-content:center}.fig img{height:100%;max-width:120px;object-fit:contain;object-position:bottom}
+.fig i{width:55px;height:100%;background:currentColor;opacity:.55;border-radius:30px 30px 4px 4px}.fig.un i{background:none;border:2px dashed}.xh input[type=number]{width:60px}.xh label{display:block;text-decoration:underline}
