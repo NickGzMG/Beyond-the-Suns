@@ -1,0 +1,12 @@
+ATUALIZAÇÃO v3.7 — CONTEÚDO E EDITOR VISUAL
+
+- Aplicadas 50 edições do backup de 28/12/2026.
+- Preservadas 82 imagens embutidas no backup como arquivos locais.
+- Adicionadas as transcrições integrais GPT 19 e GPT 20, sem misturar seus conteúdos.
+- Adicionada ficha provisória de Edward Shaw.
+- Adicionado roteiro provisório “A primeira entrega — roteiro de teste”, com notas de correção visual da página 1.
+- Os 13 planetas agora aparecem individualmente como cards na seção Natureza dos 13 planetas.
+- “Arte alternativa” foi substituída por “Arte descartada ou desaprovada”.
+- Editor de imagens: mover para cima/baixo e definir largura de 50%, 75% ou 100%.
+- Galeria: duas imagens por linha em telas maiores; uma em telas estreitas.
+- Backup original e assets anteriores preservados.

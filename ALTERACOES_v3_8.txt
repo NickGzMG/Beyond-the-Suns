@@ -1,0 +1,16 @@
+ATUALIZAÇÃO v3.8 — HISTÓRIA, CONVERSAS E INTERATIVIDADE
+
+- Adicionados GPT 21 (registro parcial recuperado, claramente identificado) e GPT 22 (registro editorial desta conversa).
+- Atualizada a página dos Dárans com a estimativa provisória de 50–70 integrantes atuais.
+- Criadas páginas provisórias: Guerra dos Sete, Paz Armada e Hipótese do Oitavo Clã.
+- Arquivada a proposta de um Segundo Grande Silêncio como não adotada por enquanto.
+- Implementado Arquivo do Ravell com notas locais por ficha de personagem.
+- Implementado Modo Grande Silêncio com efeitos visuais leves e relatos atmosféricos.
+- Implementado quiz interativo “Qual é o seu clã?”.
+- Adicionado céu/horizonte experimental nas fichas dos planetas, com alternância dia/noite e sinalização de conceitos ainda não canônicos.
+- Criada Linha do tempo viva sem datas inventadas.
+- Criado glossário contextual por hover para termos do universo.
+- Criado atlas clicável com acesso às 13 fichas planetárias.
+- Criada Teia de relações editável; estados não definidos por padrão e alterações locais.
+- Criado Museu das ideias para filtrar registros antigos por status.
+- Preservados assets e backups anteriores.

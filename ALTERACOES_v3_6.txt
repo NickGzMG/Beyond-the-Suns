@@ -1,0 +1,12 @@
+ATUALIZAÇÃO v3.6 — GALERIA DE IMAGENS
+
+- Galeria das fichas posicionada logo após título e apresentação, antes do texto principal.
+- Grade com até duas imagens por linha em telas maiores; em telas estreitas, uma imagem por linha.
+- Cada imagem mantém área de visualização ampla e proporção preservada, sem encolher progressivamente com o aumento da quantidade.
+- Clique em uma imagem para abrir visualização ampliada em tela sobreposta.
+- Fechamento pelo botão ×, clique no fundo escurecido ou tecla Esc.
+- Legendas preservadas e exibidas também na visualização ampliada.
+- Imagens ausentes continuam sinalizadas sem gerar interação falsa.
+- Nenhum asset ou símbolo planetário foi substituído nesta atualização.
+
+Esta versão altera apenas a apresentação e interação da galeria.

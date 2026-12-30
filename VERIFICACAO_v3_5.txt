@@ -1,0 +1,12 @@
+VERIFICAÇÃO TÉCNICA — v3.5
+
+Páginas estruturadas: 96
+Conversas no índice: 20
+Linhas de conversa: 27247
+Referências de imagem nas fichas: 108
+Imagens referenciadas ausentes: 0
+
+As imagens que já existiam no ZIP-base foram comparadas por SHA-256: 135 arquivos de imagem verificados, 0 alterados e 0 ausentes.
+O JSON de data.js foi carregado e validado.
+O JavaScript inline do index.html passou por verificação de sintaxe com Node.js.
+Todos os arquivos de transcrição listados no índice existem na pasta fontes/conversas.

@@ -1,0 +1,27 @@
+BEYOND THE SUNS — ENCICLOPÉDIA v3.8
+
+COMO ABRIR
+1. Extraia o ZIP inteiro para uma pasta do computador.
+2. Abra index.html no navegador.
+3. Não mova a pasta assets nem a pasta fontes: imagens e transcrições usam caminhos relativos.
+
+O QUE MUDOU NA v3.8
+- Preservada a base v3.7, com imagens, páginas, transcrições e backups anteriores.
+- Adicionadas as conversas GPT 21 (registro parcial recuperado) e GPT 22 (registro editorial desta conversa).
+- Atualizada a estimativa de Dárans atuais para uma faixa provisória de 50–70, sem fixar número oficial.
+- Adicionadas páginas provisórias para a Guerra dos Sete, a Paz Armada e a hipótese do Oitavo Clã.
+- O Segundo Grande Silêncio foi arquivado como ideia não adotada por enquanto.
+- Novas ferramentas: Arquivo do Ravell (anotações de dossiê locais), Modo Grande Silêncio, quiz “Qual é o seu clã?”, céu experimental dos planetas, linha do tempo viva, glossário ao passar o cursor, atlas clicável dos 13 planetas, teia de relações editável e Museu das ideias.
+- Os recursos interativos que permitem editar anotações e relações salvam dados no navegador; use Backup para transportar alterações.
+- As relações editadas e anotações são registros locais e não alteram o cânone automaticamente.
+
+CONTEÚDO E CÂNONE
+“Confirmado”, “Provisório”, “Não definido”, “Não adotado” e “Descartado / Substituído” continuam sendo estados distintos. A Guerra dos Sete, a paz armada e o Oitavo Clã permanecem provisórios. O número de 50–70 Dárans é uma estimativa, não uma contagem oficial. A hipótese do Oitavo Clã não confirma que todos os criminosos pertençam a ele, nem que Deadly tenha sido sua capital.
+
+GPT 21 é parcial porque a transcrição integral não estava disponível; o arquivo identifica explicitamente o que foi recuperado e não inventa diálogos ausentes. GPT 22 é um registro editorial da conversa atual, não uma transcrição palavra por palavra.
+
+BACKUPS
+As edições feitas no navegador ficam em armazenamento local. Use “Backup” para exportar e “Importar” para restaurar. Guarde cópias externas.
+
+FONTES
+Transcrições e backups anteriores permanecem em fontes/conversas e fontes/backups.

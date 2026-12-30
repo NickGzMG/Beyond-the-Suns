@@ -1,0 +1,32 @@
+BEYOND THE SUNS — ENCICLOPÉDIA v3.5
+
+CONVERSAS
+- Renomeadas as conversas do ChatGPT para GPT 1 até GPT 18.
+- Gemini 1 e Claude 1 aparecem com os nomes de seus respectivos serviços.
+- GPT 16 foi substituído pelo histórico atualizado fornecido.
+- GPT 17 e GPT 18 foram adicionados em arquivos próprios.
+- Claude 1 foi separado do GPT 18 e arquivado como transcrição independente.
+- A fonte combinada chats.txt foi preservada em fontes/conversas/fonte_combinada_chats.txt.
+- A identificação de falas foi reconstruída por contexto; trechos ambíguos não recebem atribuição inventada.
+
+CONTEÚDO
+- Criada a página Natureza dos 13 planetas e enriquecidas as 13 fichas individuais.
+- Atualizada a história do Grande Silêncio para explicar o surgimento dos clãs como resposta ao caos social posterior ao apagão.
+- Mantida em aberto a causa técnica do apagão; ela não é tratada como mistério que precisa retornar.
+- Criado o registro de cinco páginas “A primeira entrega (teste)” como ideia não confirmada, não canônica.
+- A abertura antiga do veículo foi marcada como não definida, pois o autor ainda não decidiu se a mantém.
+- Criada a página de alternativas de abertura sugeridas pelo Claude, sem escolher uma.
+- Atualizada a distinção entre emblemas dos sete clãs e símbolos dos seis planetas adicionais.
+- Registrada a ideia de que alguns habitantes dos planetas adicionais talvez vejam os clãs como lendas, sem torná-la fato.
+- Criada a galeria com separação entre referências atuais, estudos/versões e fanarts.
+
+INTERFACE
+- Cores de destaque por planeta e por personagem.
+- Estilos próprios para páginas de planetas, personagens, história e arte.
+- Atalhos na página inicial para Natureza dos planetas e Galeria de artes.
+- Navegação com categorias Arte oficial, Arte alternativa e Fanarts.
+
+OBSERVAÇÃO SOBRE IMAGENS
+- Todos os arquivos de imagem que já estavam no ZIP-base foram preservados byte por byte.
+- As duas fanarts de grupo identificadas na Biblioteca (sofá e jogo) foram catalogadas, mas não puderam ser incorporadas como arquivos locais nesta execução porque o ambiente não disponibilizou os bytes originais. Nenhuma imagem foi recriada para substituir essas artes.
+- A referência visual de Ronan Ashford também não estava dentro do ZIP-base; a ficha foi preservada sem inventar uma imagem.
